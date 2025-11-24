@@ -1,0 +1,44 @@
+# Python
+*.pyc
+__pycache__/
+.Python
+build/
+develop-eggs/
+dist/
+eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+*.egg-info/
+.installed.cfg
+*.egg
+
+# Virtual Environment
+venv/
+env/
+.env/
+
+# Django-specific
+*.log
+*.pot
+db.sqlite3
+local_settings.py
+media/  # Or whatever your MEDIA_ROOT is set to
+static/ # If you're collecting static files locally and not serving them from a CDN/separate server
+
+# IDE specific (e.g., PyCharm)
+.idea/
+*.iml
+
+# OS specific
+.DS_Store
+Thumbs.db
+
+# Other
+.coverage
+.tox/
+.eggs/
+
+.env
